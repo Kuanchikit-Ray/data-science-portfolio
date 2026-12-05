@@ -26,11 +26,20 @@ The team aligned official tourism, hotel and transport statistics by month. We c
 
 [![Pearson correlations across six monthly indicators. Arrivals and occupancy have r = 0.913, while occupancy and bus trips have r = 0.741 before adjustment.](images/monthly-correlations.png)](images/monthly-correlations.png)
 
-*Team 01 final report, Figure 3. The matrix shows unadjusted monthly correlations from January 2023 to December 2025. Select the image to view it at full size.*
+*Team 01 final report, Figure 3. The matrix shows unadjusted monthly correlations from January 2023 to December 2025. For hotel occupancy and bus trips, the chart shows the raw correlation of 0.741. The adjusted estimate appears in the findings table below. Select the image to view it at full size.*
 
 ### Findings
 
-Hotel occupancy was strongly associated with monthly visitor arrivals (`r = 0.913`). The correlation between occupancy and bus trips fell from `0.741` to `0.179` after accounting for arrivals (nominal `p = 0.303`). These data provided insufficient evidence for a remaining linear association.
+Hotel occupancy was strongly associated with monthly visitor arrivals (Pearson `r = 0.913`).
+
+#### Hotel occupancy and public bus trips
+
+| Comparison | Correlation | How to read it |
+| --- | ---: | --- |
+| Before accounting for visitor arrivals | 0.741 | The raw monthly correlation. This is the value shown in the chart above. |
+| After accounting for visitor arrivals | 0.179 | The partial correlation after removing each series' linear relationship with visitor arrivals. |
+
+Both estimates use the same 36 months. The adjusted estimate was weaker, and the conventional test gave a nominal `p = 0.303`. The sample provided insufficient evidence that occupancy and bus trips still had a linear relationship after accounting for arrivals.
 
 October averaged more arrivals than July (3.12 million versus 3.08 million), while hotel occupancy averaged 86.8% in October and 89.9% in July. That difference of 3.1 percentage points shows why arrivals alone can give an incomplete picture of hotel demand.
 
